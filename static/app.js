@@ -35,17 +35,17 @@ function shapeRows(shape) {
   return rows.join("");
 }
 
-function renderObjects(objects) {
+function renderObjects(data) {
   $("object-rig").textContent =
-    `Calibrated rig: f = ${num(objects.rig.f, 0)} px · baseline B = ${objects.rig.B_mm} mm · ` +
-    `principal point (${objects.rig.cx}, ${objects.rig.cy}).`;
+    `Calibrated rig: f = ${num(data.rig.f, 0)} px · baseline B = ${data.rig.B_mm} mm · ` +
+    `principal point (${data.rig.cx}, ${data.rig.cy}).`;
 
   const container = $("object-cards");
   container.innerHTML = "";
 
   const order = ["rectangle", "circle", "pentagon"];
   order.forEach((name) => {
-    const s = objects[name];
+    const s = data.objects[name];
     const card = document.createElement("section");
     card.className = "obj-card";
 
@@ -61,7 +61,7 @@ function renderObjects(objects) {
     const figure = document.createElement("figure");
     figure.className = "panel";
     const img = document.createElement("img");
-    img.src = objects.figures[name];
+    img.src = data.figures[name];
     img.alt = `${name} stereo measurement`;
     img.loading = "lazy";
     const cap = document.createElement("figcaption");
