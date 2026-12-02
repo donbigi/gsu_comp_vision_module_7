@@ -1,0 +1,8 @@
+services:
+  stereo:
+    build: .
+    image: gsu-cv-module7-stereo:latest
+    container_name: calibrated-stereo-demo
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

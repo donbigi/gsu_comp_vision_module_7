@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Generated data (videos are large; objects/figures are regenerable via the pipeline)
+data/
+
+# Assignment report (kept local, not committed to the public repo)
+DERIVATIONS.md
+DERIVATIONS.pdf
+
+# Virtual environments / OS / editor
+.venv/
+venv/
+.DS_Store

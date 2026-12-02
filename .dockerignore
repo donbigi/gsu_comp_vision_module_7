@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.git/
+.DS_Store
+.claude/
+.venv/
+venv/
+data/
+*.pdf
+*.docx
+synthetic_data.py
+measure_objects.py
+measure_room.py
+generate_results.py
+stereo_core.py
+tests.py
+DERIVATIONS.md
